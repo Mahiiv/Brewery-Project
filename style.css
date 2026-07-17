@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222;
+}
+
+#header {
+  background-color: #111;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+#header h1 {
+  font-size: 28px;
+}
+#header p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+#container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #111;
+}
+
+#toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+#searchBox {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+#addBtn {
+  padding: 8px 16px;
+  background-color: #111;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#addForm {
+  display: none;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+#addForm label {
+  font-weight: bold;
+  font-size: 14px;
+}
+#addForm input,
+#addForm select {
+  width: 100%;
+  padding: 6px;
+  margin: 4px 0 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+#addForm button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+th {
+  background-color: #111;
+  color: white;
+}
+.full {
+  color: #000;
+  font-weight: bold;
+}
+.half {
+  color: #444;
+  font-weight: bold;
+}
+.low {
+  color: #777;
+  font-weight: bold;
+}
+.empty {
+  color: #aaa;
+  font-weight: bold;
+}
+table button {
+  background-color: #eee;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 3px 8px;
+}
+#noResult {
+  display: none;
+  text-align: center;
+  margin-top: 15px;
+  color: #777;
+}
