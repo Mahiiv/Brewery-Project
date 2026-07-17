@@ -2,7 +2,8 @@
 
 A simple web page that shows what beers are currently on tap at The Varanasi Taproom. You can search the list, add new beers, and remove them, all without refreshing the page. Works on both desktop and mobile screens.
 
-##Live Vercel Link:
+## Live URL
+https://brewery-project-theta.vercel.app/
 
 
 ## Files
